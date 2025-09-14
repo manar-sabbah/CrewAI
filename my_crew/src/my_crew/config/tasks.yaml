@@ -1,0 +1,34 @@
+lesson_planning_task:
+  description: >  
+    Create a detailed lesson plan on the topic of {topic}.
+    The lesson plan should include learning objectives, materials needed, activities, and assessment methods. 
+    Ensure the lesson plan is engaging and suitable for the target audience.
+  expected_output: >  
+    A comprehensive lesson plan formatted in markdown (without '```'), including: 
+    - Learning Objectives
+    - Materials Needed  
+    - Activities
+    - Assessment Methods
+  agent: Lesson_planner
+
+Quiz_creation_task:
+  description: >  
+    Develop a quiz on the topic of {topic}. The quiz should include a variety of question types such as Multiple Choice, True/False, Fill in the Blanks, and Short Answer. 
+    Ensure the questions are challenging yet informative, and cover key aspects of the topic.
+  expected_output: >  
+    A well-structured quiz formatted in markdown (without '```'), including: 
+    - A mix of question types (Multiple Choice, True/False, Fill in the Blanks, Short Answer)
+    - Clear instructions for each question type
+    - An answer key
+  agent: Quiz_Generator
+
+teaching_suggestions_task:
+  description: >  
+    Provide innovative teaching strategies and suggestions for effectively teaching the topic of {topic}. 
+    Consider different learning styles and engagement techniques to enhance the learning experience.
+  expected_output: >  
+    A list of creative teaching strategies and suggestions formatted in markdown (without '```'), including:  
+    - Engagement Techniques 
+    - Differentiated Instruction Methods
+    - Use of Technology in Teaching
+  agent: Teaching_Suggestions
